@@ -1,1 +1,1 @@
-# 2.-nikita-invitation
+# nikita-invitation
